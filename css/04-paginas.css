@@ -1,0 +1,32 @@
+/* 04-paginas.css | Reglas exclusivas de cada vista */
+.page-home .hero { position: relative; min-height: 520px; display: grid; align-items: center; overflow: hidden; }
+.page-home .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.page-home .overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.68), rgba(0,0,0,.24)); }
+.hero-texto { position: relative; z-index: 1; width: min(520px, 88%); margin-left: clamp(20px, 9vw, 120px); color: var(--blanco); }
+.hero-texto h1 { margin-bottom: 16px; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.08; }
+.hero-texto p { margin-bottom: 28px; font-size: clamp(1.05rem, 2vw, 1.35rem); }
+.page-home .botones { justify-content: flex-start; }
+.como-funciona { padding: 70px min(8vw, 120px); background: var(--blanco); }
+.como-funciona h2 { margin-bottom: 38px; color: var(--verde); text-align: center; font-size: clamp(2rem, 4vw, 2.6rem); }
+.contenedor-items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; max-width: 1080px; margin: 0 auto; }
+.item { display: grid; justify-items: center; gap: 14px; padding: 28px 22px; text-align: center; border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); transition: transform var(--transicion), box-shadow var(--transicion); }
+.icono { display: grid; place-items: center; width: 78px; aspect-ratio: 1; border-radius: 50%; color: var(--blanco); font-size: 2rem; }
+.verde { background: var(--verde); }.naranja { background: var(--naranja); }
+.item p { color: var(--gris); }
+
+.page-auth { display: grid; place-items: center; min-height: 100vh; padding: 20px; background: url('../imagenes/fondocomidas.png') center/cover fixed; }
+.page-auth .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.56); }
+.login-card, .register-card { position: relative; z-index: 1; width: min(100%, 450px); display: grid; gap: 18px; padding: 36px; border-radius: 24px; background: rgba(255,255,255,.96); box-shadow: 0 20px 60px rgba(0,0,0,.28); }
+.register-card { width: min(100%, 650px); }
+.logo { display: grid; justify-items: center; gap: 10px; text-align: center; color: var(--gris); }
+.logo img { width: 130px; }
+.login-card form, .register-card form { display: grid; gap: 16px; }
+.row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.olvido, .registrate, .login-link { color: var(--gris); text-align: center; font-size: .95rem; }
+.olvido { color: var(--verde); text-align: right; text-decoration: none; }
+.registrate a, .login-link a { color: var(--verde); font-weight: 800; }
+.match-message { min-height: 1em; }
+
+.page-order main > h1 { color: var(--verde); text-align: center; }
+.page-order main > .subtitulo { margin: 8px 0 26px; text-align: center; }
+.page-order form { display: grid; }

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Pedidos | EcoFood</title>
+
+    <link rel="stylesheet" href="../css/01-base.css">
+    <link rel="stylesheet" href="../css/02-layout.css">
+    <link rel="stylesheet" href="../css/03-componentes.css">
+    <link rel="stylesheet" href="../css/04-paginas.css">
+    <link rel="stylesheet" href="../css/05-responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="page-standard">
+
+    <header>
+
+    <div class="logo-container">
+      <img src="../imagenes/ecofood.png" alt="EcoFood">
+    </div>
+
+    <input type="checkbox" id="menu">
+
+    <label for="menu" class="menu-icon">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+
+    <nav>
+
+      <a href="index.html">Inicio</a>
+
+      <a href="menu.html">Menú</a>
+
+      <a href="pedidos.html" class="activo">Pedido</a>
+
+      <a href="ofertas.html" >Ofertas</a>
+
+    </nav>
+
+    <div class="carrito">
+       <span></span>
+    </div>
+
+  </header>
+
+    <main>
+
+        <section class="titulo">
+            <h1>Mis Pedidos</h1>
+            <div class="linea"></div>
+            <p>Aquí puedes ver el estado de tus pedidos realizados</p>
+        </section>
+
+        <section class="tabla-pedidos">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>N° Pedido</th>
+                        <th>Cliente</th>
+                        <th>Productos seleccionados</th>
+                        <th>Cantidad</th>
+                        <th>Total</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>001</td>
+                        <td>Sofía Ramírez</td>
+                        <td>Pizza Familiar, Ensalada Mixta</td>
+                        <td>2</td>
+                        <td>S/ 26.00</td>
+                        <td><span class="enviado">Enviado</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>002</td>
+                        <td>Luis Pérez</td>
+                        <td>Hamburguesa Clásica</td>
+                        <td>1</td>
+                        <td>S/ 10.00</td>
+                        <td><span class="proceso">En Proceso</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>003</td>
+                        <td>Ana Torres</td>
+                        <td>Pasta Alfredo, Pizza Familiar</td>
+                        <td>3</td>
+                        <td>S/ 48.00</td>
+                        <td><span class="preparando">Preparando</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>004</td>
+                        <td>Carlos Gómez</td>
+                        <td>Ensalada Mixta</td>
+                        <td>1</td>
+                        <td>S/ 6.00</td>
+                        <td><span class="enviado">Enviado</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>005</td>
+                        <td>María López</td>
+                        <td>Hamburguesa Clásica, Pasta Alfredo</td>
+                        <td>2</td>
+                        <td>S/ 24.00</td>
+                        <td><span class="proceso">En Proceso</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section class="volver">
+
+            <a href="index.html" class="btn-volver">
+                <i class="fa-solid fa-arrow-left"></i>
+                Volver al Inicio
+            </a>
+
+        </section>
+
+    </main>
+    <footer>
+
+        <div class="footer">
+
+            <div class="footer-columna">
+
+                <h3>Contáctanos</h3>
+
+                <p>✉ contacto@ecofood.com</p>
+
+                <p>📞 +51 967 654 321</p>
+
+            </div>
+
+            <div class="footer-columna">
+
+                <h3>Síguenos</h3>
+
+                <div class="redes">
+
+                    <a href="#"><img src="../imagenes/facebook1.png" alt=""></a>
+
+                    <a href="#"><img src="../imagenes/instagram1.png" alt=""></a>
+
+                    <a href="#"><img src="../imagenes/whatsapp.png" alt=""></a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-columna">
+
+                <h3>EcoFood</h3>
+
+                <p>Rescatando alimentos,</p>
+
+                <p>Alimentando vidas.</p>
+
+            </div>
+
+        </div>
+
+        <div class="copy">
+            © 2026 EcoFood - Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

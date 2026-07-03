@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFood | Realizar Pedido</title>
+
+
+    <link rel="stylesheet" href="../css/01-base.css">
+    <link rel="stylesheet" href="../css/02-layout.css">
+    <link rel="stylesheet" href="../css/03-componentes.css">
+    <link rel="stylesheet" href="../css/04-paginas.css">
+    <link rel="stylesheet" href="../css/05-responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="page-order">
+    <header>
+
+        <div class="logo-container">
+            <img src="../imagenes/ecofood.png" alt="EcoFood">
+        </div>
+
+        <input type="checkbox" id="menu">
+
+        <label for="menu" class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <nav>
+
+            <a href="index.html">Inicio</a>
+
+            <a href="menu.html">Menú</a>
+
+            <a href="pedidos.html">Pedido</a>
+
+            <a href="ofertas.html">Ofertas</a>
+
+        </nav>
+
+        <div class="carrito">
+            🛒 <span>(0)</span>
+        </div>
+
+    </header>
+
+    <main>
+
+        <h1>
+            <i class="fa-solid fa-cart-shopping"></i>
+            Realizar Pedido
+        </h1>
+
+        <p class="subtitulo">
+            Completa tus datos para realizar tu pedido
+        </p>
+
+        <form action="pedidos.html" method="post">
+
+            <section class="datos">
+
+                <div class="grupo">
+
+                    <label>
+                        <i class="fa-solid fa-user"></i>
+                        Nombres
+                    </label>
+
+                    <input type="text" name="nombre" placeholder="Ingresa tus nombres" required>
+
+                </div>
+
+                <div class="fila">
+
+                    <div class="grupo">
+
+                        <label>Apellido paterno</label>
+
+                        <input type="text" name="apellido_paterno" placeholder="Apellido paterno" required>
+
+                    </div>
+
+                    <div class="grupo">
+
+                        <label>Apellido materno</label>
+
+                        <input type="text" name="apellido_materno" placeholder="Apellido materno" required>
+
+                    </div>
+
+                </div>
+
+                <div class="fila">
+
+                    <div class="grupo">
+
+                        <label>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Dirección
+                        </label>
+
+                        <input type="text" name="direccion" placeholder="Ingresa tu dirección" required>
+
+                    </div>
+
+                    <div class="grupo">
+
+                        <label>
+                            <i class="fa-solid fa-phone"></i>
+                            Teléfono
+                        </label>
+
+                        <input type="tel" name="telefono" placeholder="Ingresa tu teléfono" required>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <h2 class="titulo-platos">
+                <i class="fa-solid fa-utensils"></i>
+                Selecciona tus platos
+            </h2>
+
+            <section class="contenedor-platos">
+                <div class="card-plato">
+                    <input type="checkbox" name="platos[]" value="Pizza Familiar">
+
+                    <img src="../imagenes/pizza.png" alt="Pizza">
+
+                    <h3>Pizza Familiar</h3>
+
+                    <p>Pizza con queso y pepperoni.</p>
+
+                    <span class="precio">S/. 20.00</span>
+
+                    <label>Cantidad</label>
+
+                    <select name="cantidad_pizza">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                    </select>
+
+                </div>
+
+                <div class="card-plato">
+
+                    <input type="checkbox" name="platos[]" value="Hamburguesa">
+
+                    <img src="../imagenes/hamburguesa.png" alt="Hamburguesa">
+
+                    <h3>Hamburguesa Clásica</h3>
+
+                    <p>Carne, queso y papas fritas.</p>
+
+                    <span class="precio">S/. 15.00</span>
+
+                    <label>Cantidad</label>
+
+                    <select name="cantidad_hamburguesa">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                    </select>
+
+                </div>
+
+                <div class="card-plato">
+
+                    <input type="checkbox" name="platos[]" value="Pasta">
+
+                    <img src="../imagenes/pastasalsaalfredo.png" alt="Pasta">
+
+                    <h3>Pasta Alfredo</h3>
+
+                    <p>Pasta con salsa Alfredo.</p>
+
+                    <span class="precio">S/. 18.00</span>
+
+                    <label>Cantidad</label>
+
+                    <select name="cantidad_pasta">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                    </select>
+
+                </div>
+
+
+            </section>
+
+
+            <div class="botones">
+
+                <a class="btn-enviar" href="pedidos.html"><i class="fa-solid fa-paper-plane"></i> Enviar Pedido</a>
+
+                <a href="menu.html" class="btn-volver">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Volver al Menú
+                </a>
+
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>

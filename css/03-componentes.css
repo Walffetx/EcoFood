@@ -1,0 +1,68 @@
+/* 03-componentes.css | Botones, formularios, tarjetas y tablas */
+.titulo { display: grid; justify-items: center; gap: 12px; margin-bottom: 40px; text-align: center; }
+.titulo h1 { color: var(--verde); font-size: clamp(2rem, 4vw, 2.7rem); }
+.titulo p, .subtitulo { color: var(--gris); }
+.linea { width: 74px; height: 4px; border-radius: 100px; background: var(--naranja); }
+
+.btn-verde, .btn-naranja, .btn, .btn-volver, .btn-enviar, .login-card button, .register-card button, .menu button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 11px 20px;
+  border: 0;
+  border-radius: 9px;
+  color: var(--blanco);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform var(--transicion), background var(--transicion), box-shadow var(--transicion);
+}
+.btn-verde, .btn, .btn-enviar, .login-card button, .register-card button, .menu button { background: var(--verde); }
+.btn-naranja, .btn-volver { background: var(--naranja); }
+.btn-verde:hover, .btn:hover, .btn-enviar:hover, .login-card button:hover, .register-card button:hover, .menu button:hover { background: #236328; transform: translateY(-2px); box-shadow: var(--sombra); }
+.btn-naranja:hover, .btn-volver:hover { background: #c85b00; transform: translateY(-2px); box-shadow: var(--sombra); }
+
+.menu, .tabla-pedidos { overflow-x: auto; border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); }
+table { width: 100%; border-collapse: collapse; min-width: 760px; }
+th, td { padding: 16px; border-bottom: 1px solid var(--borde); text-align: left; vertical-align: middle; }
+th { background: var(--verde); color: var(--blanco); font-size: .95rem; }
+tbody tr { transition: background var(--transicion); }
+tbody tr:hover { background: var(--verde-claro); }
+.producto { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+.producto img { width: 58px; height: 58px; border-radius: 10px; object-fit: cover; }
+.tachado, .antes span { color: #8b9490; text-decoration: line-through; }
+.precio { color: var(--verde); font-weight: 800; }
+.center, .volver { display: flex; justify-content: center; margin-top: 30px; }
+
+.contenedorOfertas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.card { position: relative; overflow: hidden; border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); transition: transform var(--transicion), box-shadow var(--transicion); }
+.card:hover, .card-plato:hover, .item:hover { transform: translateY(-7px); box-shadow: 0 16px 30px rgba(18,71,29,.18); }
+.card > img { width: 100%; height: 170px; object-fit: cover; }
+.descuento { position: absolute; top: 12px; right: 12px; padding: 6px 10px; border-radius: 999px; color: var(--blanco); background: var(--naranja); font-weight: 800; font-size: .85rem; }
+.contenido { display: grid; gap: 10px; padding: 18px; }
+.contenido h2 { color: var(--verde); font-size: 1.2rem; }
+.descripcion { color: var(--gris); min-height: 48px; }
+.estado { color: #9a4f00; font-weight: 700; }
+
+.enviado, .proceso, .preparando { display: inline-block; padding: 6px 10px; border-radius: 999px; font-size: .85rem; font-weight: 800; }
+.enviado { background: #dff5e1; color: #146a22; }
+.proceso { background: #fff0cc; color: #915d00; }
+.preparando { background: #e0ecff; color: #1e5aac; }
+
+.datos { display: grid; gap: 18px; padding: 24px; border-radius: var(--radio); background: #f1f8f1; }
+.fila { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.grupo { display: grid; gap: 7px; }
+.grupo label, .card-plato label { color: var(--verde-oscuro); font-weight: 700; }
+.grupo input, .card-plato select, .input-box input { width: 100%; min-height: 44px; border: 1px solid var(--borde); border-radius: 8px; background: var(--blanco); padding: 10px 12px; outline: 0; transition: border-color var(--transicion), box-shadow var(--transicion); }
+.grupo input:focus, .card-plato select:focus, .input-box input:focus { border-color: var(--verde); box-shadow: 0 0 0 3px rgba(46,125,50,.15); }
+.titulo-platos { margin: 32px 0 18px; color: var(--verde); }
+.contenedor-platos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.card-plato { display: grid; gap: 11px; padding: 18px; border: 1px solid var(--borde); border-radius: var(--radio); background: var(--blanco); box-shadow: var(--sombra); transition: transform var(--transicion), box-shadow var(--transicion); }
+.card-plato img { width: 100%; height: 160px; border-radius: 10px; object-fit: cover; }
+.botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 28px; }
+
+.input-box { position: relative; display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 14px; border: 1px solid var(--borde); border-radius: 10px; background: var(--blanco); }
+.input-box i { color: var(--verde); }
+.input-box input { border: 0; padding: 8px 0; }
+.input-box input:focus { box-shadow: none; }

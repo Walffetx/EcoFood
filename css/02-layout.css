@@ -1,0 +1,48 @@
+/* 02-layout.css | Estructura general reutilizable */
+body:not(.page-auth) {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 10px clamp(20px, 5vw, 64px);
+  background: var(--blanco);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, .08);
+}
+.logo-container img { width: 104px; height: auto; }
+#menu { display: none; }
+.menu-icon { display: none; color: var(--verde); font-size: 1.7rem; cursor: pointer; }
+nav { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 3vw, 40px); }
+nav a {
+  padding: 10px 0;
+  color: var(--texto);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+  transition: color var(--transicion), border-color var(--transicion);
+}
+nav a:hover, nav a.activo { color: var(--verde); border-bottom-color: var(--verde); }
+.usuario, .carrito { display: flex; align-items: center; gap: 8px; color: var(--verde); font-weight: 600; white-space: nowrap; }
+.usuario i { font-size: 2rem; }
+.carrito { color: var(--naranja); font-size: 1.1rem; }
+
+main { width: min(1120px, 92%); margin: 0 auto; padding: 56px 0; }
+.page-home main { width: 100%; padding: 0; }
+
+footer { background: var(--verde-oscuro); color: var(--blanco); padding: 28px clamp(20px, 5vw, 64px) 12px; }
+.footer { width: min(1120px, 100%); margin: 0 auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.footer-columna h3 { margin-bottom: 10px; font-size: 1.15rem; }
+.footer-columna p { margin: 5px 0; color: rgba(255,255,255,.88); }
+.redes { display: flex; gap: 12px; margin-top: 10px; }
+.redes a { display: inline-grid; place-items: center; transition: transform var(--transicion); }
+.redes a:hover { transform: translateY(-3px); }
+.redes img { width: 38px; height: 38px; object-fit: contain; }
+.copy { width: min(1120px, 100%); margin: 20px auto 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.28); text-align: center; font-size: .9rem; color: rgba(255,255,255,.82); }
