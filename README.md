@@ -1,6 +1,6 @@
-# EcoFood — CSS optimizado
+# EcoFood — Proyecto web
 
-Esta versión conserva el diseño y las páginas del proyecto original, pero elimina la duplicación de estilos.
+Primera entrega del proyecto con solo HTML y CSS
 
 ## CSS usado
 
@@ -10,7 +10,6 @@ Esta versión conserva el diseño y las páginas del proyecto original, pero eli
 - `04-paginas.css`: reglas exclusivas de inicio, autenticación y formulario de pedido.
 - `05-responsive.css`: Media Queries para tablet y celular.
 
-Antes existían 7 archivos CSS con muchas reglas repetidas para header, navegación, footer y estilos responsive. Ahora hay 5 archivos por responsabilidad, enlazados desde cada HTML. Esto evita modificar lo mismo en varias páginas.
 
 ## Nota
 
