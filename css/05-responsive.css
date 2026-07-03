@@ -51,6 +51,12 @@
     display: none;
   }
 
+  .auth-actions {
+    margin-left: 0;
+    width: 100%;
+    justify-content: flex-end;
+  }
+
   .carrito {
     margin-left: auto;
     order: 1;

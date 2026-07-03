@@ -56,6 +56,20 @@ nav a.activo {
   border-bottom-color: var(--verde);
 }
 
+.auth-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.auth-actions .btn-verde,
+.auth-actions .btn-naranja {
+  min-height: 38px;
+  padding: 8px 14px;
+  font-size: .95rem;
+}
+
 .usuario,
 .carrito {
   display: flex;
